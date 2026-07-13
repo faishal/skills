@@ -1,0 +1,25 @@
+{
+  "name": "sre-eng-skills",
+  "version": "1.0.0",
+  "description": "Personal day-to-day SRE and engineering skill pack: SLOs/error budgets, incident response, cloud architecture, Kubernetes, Terraform, monitoring, chaos engineering, database tuning, security review, debugging, and CLI design.",
+  "author": {
+    "name": "faishal"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-skill",
+    "claude-code",
+    "sre",
+    "devops",
+    "kubernetes",
+    "terraform",
+    "cloud",
+    "monitoring",
+    "chaos-engineering",
+    "database",
+    "security",
+    "debugging",
+    "cli"
+  ],
+  "skills": "./skills/"
+}
