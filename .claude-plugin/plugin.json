@@ -1,7 +1,7 @@
 {
   "name": "sre-eng-skills",
   "version": "1.0.0",
-  "description": "Personal day-to-day SRE and engineering skill pack: SLOs/error budgets, incident response, cloud architecture, Kubernetes, Terraform, monitoring, chaos engineering, database tuning, security review, debugging, and CLI design.",
+  "description": "Personal day-to-day SRE and engineering skill pack: SLOs/error budgets, incident response, cloud architecture, Kubernetes, Terraform, monitoring, chaos engineering, database tuning, security, debugging, CLI design, code review, architecture, testing, and legacy modernization.",
   "author": {
     "name": "faishal"
   },
@@ -19,7 +19,13 @@
     "database",
     "security",
     "debugging",
-    "cli"
+    "cli",
+    "code-review",
+    "architecture",
+    "microservices",
+    "api-design",
+    "testing",
+    "legacy-modernization"
   ],
   "skills": "./skills/"
 }

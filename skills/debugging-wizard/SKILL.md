@@ -10,7 +10,7 @@ metadata:
   role: specialist
   scope: analysis
   output-format: analysis
-  related-skills: test-master, fullstack-guardian, monitoring-expert
+  related-skills: test-master, monitoring-expert
 ---
 
 # Debugging Wizard

@@ -19,6 +19,14 @@ supporting `references/` docs.
 | [security-reviewer](skills/security-reviewer/SKILL.md) | SAST, secret scanning, infra security review |
 | [debugging-wizard](skills/debugging-wizard/SKILL.md) | Systematic debugging strategies and tooling |
 | [cli-developer](skills/cli-developer/SKILL.md) | CLI UX patterns and design across Python/Node/Go |
+| [code-reviewer](skills/code-reviewer/SKILL.md) | PR review: bugs, security issues, code smells, maintainability |
+| [architecture-designer](skills/architecture-designer/SKILL.md) | System design, ADRs, tech trade-offs, scalability planning |
+| [microservices-architect](skills/microservices-architect/SKILL.md) | Service decomposition, boundaries, sagas, event sourcing, CQRS |
+| [api-designer](skills/api-designer/SKILL.md) | REST/GraphQL API design, OpenAPI specs, versioning, pagination |
+| [test-master](skills/test-master/SKILL.md) | Unit/integration/E2E test strategy, coverage, flaky test triage |
+| [secure-code-guardian](skills/secure-code-guardian/SKILL.md) | Secure implementation: auth, input validation, OWASP Top 10 |
+| [spec-miner](skills/spec-miner/SKILL.md) | Reverse-engineering undocumented/legacy codebases |
+| [legacy-modernizer](skills/legacy-modernizer/SKILL.md) | Incremental migration strategies, strangler fig, monolith decomposition |
 
 ## How to use
 
